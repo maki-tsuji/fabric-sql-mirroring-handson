@@ -1,0 +1,17 @@
+# Azure / Bicep
+*.azcli
+.bicep/
+
+# Secrets / local params
+*.local.bicepparam
+*.env
+appsettings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vs/
+.vscode/
+*.user
